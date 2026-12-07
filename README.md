@@ -247,11 +247,7 @@ Passionate learner, always exploring new technologies
 
 ### *"The only way to learn a new programming language is by writing programs in it."* - Dennis Ritchie
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohammed-amine-ben/Mohammed-amine-ben/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohammed-amine-ben/Mohammed-amine-ben/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Mohammed-amine-ben/Mohammed-amine-ben/output/github-contribution-grid-snake.svg" />
-</picture>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
 
 **Learning every day, one commit at a time**
 
